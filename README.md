@@ -12,4 +12,4 @@ I'm interested in the intersection of **software engineering, systems, data, and
 
 I enjoy understanding how technology works at a fundamental level and applying that knowledge to build reliable, efficient, and useful systems.
 
-📫 Connect with me on [LinkedIn](www.linkedin.com/in/jacob-baker123).
+📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/jacob-baker123/).
