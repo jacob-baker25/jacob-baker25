@@ -11,3 +11,5 @@ I'm interested in the intersection of **software engineering, systems, data, and
 - ⚙️ **Embedded Systems:** I have hands-on experience with autonomous robotics, sensor integration, and hardware–software co-design.
 
 I enjoy understanding how technology works at a fundamental level and applying that knowledge to build reliable, efficient, and useful systems.
+
+📫 Connect with me on [LinkedIn](www.linkedin.com/in/jacob-baker123).
